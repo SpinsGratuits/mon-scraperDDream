@@ -1,12 +1,22 @@
 [
     {
         "source": "mosttechs",
-        "date_scraping": "29/11/2026 @ 17:05",
-        "date_scraping1": "29/11/2026 @ 17:05",
+        "date_scraping": "29/11/2026 @ 18:05",
+        "date_scraping1": "29/11/2026 @ 18:05",
         "date": "29/11/2026",
-        "heure": "17:05",
+        "heure": "18:05",
         "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_291126bbz",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_291126baa&d10x_link_id=giqeTPgMG2611&af_sub5=d10xlidaf_giqeTPgMG2611&adj_d10x_link_id=giqeTPgMG2611",
+        "badge": "NEW"
+    },
+    {
+        "source": "mosttechs",
+        "date_scraping": "29/11/2026 @ 18:05",
+        "date_scraping1": "29/11/2026 @ 18:05",
+        "date": "29/11/2026",
+        "heure": "18:05",
+        "recompense": "Rolls gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_291126bbz&fbclid=PAb21jcAV5NOxleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp_WG2hPm29EM_30PYugob9d9LcnhtGTkh0K5G-NWL7sHnwvN872xbPYchPA8_aem_TpejS3YZqRaX9aRmAdIsQQ",
         "badge": "NEW"
     },
     {
