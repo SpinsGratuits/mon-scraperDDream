@@ -7,7 +7,7 @@
         "heure": "18:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_291126baa&d10x_link_id=giqeTPgMG2611&af_sub5=d10xlidaf_giqeTPgMG2611&adj_d10x_link_id=giqeTPgMG2611",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -17,7 +17,7 @@
         "heure": "18:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_291126bbz&fbclid=PAb21jcAV5NOxleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp_WG2hPm29EM_30PYugob9d9LcnhtGTkh0K5G-NWL7sHnwvN872xbPYchPA8_aem_TpejS3YZqRaX9aRmAdIsQQ",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -117,46 +117,6 @@
         "heure": "20:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://d10xl.com/dicedreams/K4C6F",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "25/11/2026 @ 19:05",
-        "date_scraping1": "25/11/2026 @ 19:05",
-        "date": "25/11/2026",
-        "heure": "19:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_251126bbp",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "25/11/2026 @ 19:05",
-        "date_scraping1": "25/11/2026 @ 19:05",
-        "date": "25/11/2026",
-        "heure": "19:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_251126ccx",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "25/11/2026 @ 19:05",
-        "date_scraping1": "25/11/2026 @ 19:05",
-        "date": "25/11/2026",
-        "heure": "19:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/wqbpH",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "25/11/2026 @ 06:05",
-        "date_scraping1": "25/11/2026 @ 06:05",
-        "date": "25/11/2026",
-        "heure": "06:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_241126bpa",
         "badge": ""
     }
 ]
