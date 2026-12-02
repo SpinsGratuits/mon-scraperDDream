@@ -7,7 +7,7 @@
         "heure": "18:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_011226vvq",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -17,7 +17,7 @@
         "heure": "17:06",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_011226bpp",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -117,76 +117,6 @@
         "heure": "16:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://d10xl.com/dicedreams/1uSbO",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "27/11/2026 @ 18:05",
-        "date_scraping1": "27/11/2026 @ 18:05",
-        "date": "27/11/2026",
-        "heure": "18:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_271126bbq",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "27/11/2026 @ 17:05",
-        "date_scraping1": "27/11/2026 @ 17:05",
-        "date": "27/11/2026",
-        "heure": "17:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/ohGGz",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "27/11/2026 @ 17:05",
-        "date_scraping1": "27/11/2026 @ 17:05",
-        "date": "27/11/2026",
-        "heure": "17:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_271126cvv",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "26/11/2026 @ 20:05",
-        "date_scraping1": "27/11/2026 @ 20:05",
-        "date": "27/11/2026",
-        "heure": "20:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/sVCdn",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "26/11/2026 @ 20:05",
-        "date_scraping1": "27/11/2026 @ 20:05",
-        "date": "27/11/2026",
-        "heure": "20:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/iKozI",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "26/11/2026 @ 20:05",
-        "date_scraping1": "27/11/2026 @ 20:05",
-        "date": "27/11/2026",
-        "heure": "20:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/wR0Eh",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "26/11/2026 @ 20:05",
-        "date_scraping1": "27/11/2026 @ 20:05",
-        "date": "27/11/2026",
-        "heure": "20:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/K4C6F",
         "badge": ""
     }
 ]
