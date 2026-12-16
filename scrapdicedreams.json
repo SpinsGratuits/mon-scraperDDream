@@ -1,13 +1,33 @@
 [
     {
-        "source": "mosttechs",
-        "date_scraping": "14/12/2026 @ 18:05",
-        "date_scraping1": "14/12/2026 @ 18:05",
+        "source": "gamewave",
+        "date_scraping": "16/12/2026 @ 18:37",
+        "date_scraping1": "16/12/2026 @ 00:00",
+        "date": "16/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_151226baz",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "16/12/2026 @ 18:37",
+        "date_scraping1": "15/12/2026 @ 19:40",
+        "date": "15/12/2026",
+        "heure": "19:40",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_141226plp",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "16/12/2026 @ 18:37",
+        "date_scraping1": "14/12/2026 @ 19:40",
         "date": "14/12/2026",
-        "heure": "18:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_141226plp&d10x_link_id=giqIsiSKb2612&af_sub5=d10xlidaf_giqIsiSKb2612&adj_d10x_link_id=giqIsiSKb2612",
-        "badge": ""
+        "heure": "19:40",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityWhatsapp_141226",
+        "badge": "NEW"
     },
     {
         "source": "mosttechs",
@@ -21,22 +41,22 @@
     },
     {
         "source": "mosttechs",
-        "date_scraping": "14/12/2026 @ 15:05",
-        "date_scraping1": "14/12/2026 @ 15:05",
+        "date_scraping": "13/12/2026 @ 17:05",
+        "date_scraping1": "13/12/2026 @ 17:05",
         "date": "14/12/2026",
-        "heure": "15:05",
+        "heure": "17:05",
         "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/yArsa",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_131226vvc",
         "badge": ""
     },
     {
         "source": "mosttechs",
-        "date_scraping": "13/12/2026 @ 17:05",
-        "date_scraping1": "13/12/2026 @ 17:05",
+        "date_scraping": "12/12/2026 @ 18:05",
+        "date_scraping1": "12/12/2026 @ 18:05",
         "date": "13/12/2026",
-        "heure": "17:05",
+        "heure": "18:05",
         "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_131226vvc",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_121226caw",
         "badge": ""
     },
     {
@@ -60,23 +80,23 @@
         "badge": ""
     },
     {
-        "source": "mosttechs",
-        "date_scraping": "12/12/2026 @ 18:05",
-        "date_scraping1": "12/12/2026 @ 18:05",
+        "source": "gamewave",
+        "date_scraping": "16/12/2026 @ 18:37",
+        "date_scraping1": "12/12/2026 @ 19:40",
         "date": "12/12/2026",
-        "heure": "18:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_121226caw",
-        "badge": ""
+        "heure": "19:40",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityWhatsapp_121226",
+        "badge": "NEW"
     },
     {
-        "source": "mosttechs",
-        "date_scraping": "12/12/2026 @ 15:05",
-        "date_scraping1": "12/12/2026 @ 15:05",
+        "source": "gamewave",
+        "date_scraping": "16/12/2026 @ 18:37",
+        "date_scraping1": "12/12/2026 @ 19:40",
         "date": "12/12/2026",
-        "heure": "15:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/ovCRA",
-        "badge": ""
+        "heure": "19:40",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_111226bbp",
+        "badge": "NEW"
     }
 ]
