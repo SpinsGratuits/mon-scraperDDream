@@ -1,6 +1,16 @@
 [
     {
         "source": "gamewave",
+        "date_scraping": "18/12/2026 @ 08:05",
+        "date_scraping1": "18/12/2026 @ 00:00",
+        "date": "18/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_171226waq",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
         "date_scraping": "18/12/2026 @ 06:05",
         "date_scraping1": "18/12/2026 @ 00:00",
         "date": "18/12/2026",
