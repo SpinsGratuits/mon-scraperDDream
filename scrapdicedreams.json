@@ -3,7 +3,7 @@
         "source": "gamewave",
         "date_scraping": "19/12/2026 @ 19:05",
         "date_scraping1": "19/12/2026 @ 00:00",
-        "date": "19/12/2026",
+        "date": "20/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_191226asc",
@@ -13,7 +13,7 @@
         "source": "gamewave",
         "date_scraping": "19/12/2026 @ 19:05",
         "date_scraping1": "19/12/2026 @ 00:00",
-        "date": "19/12/2026",
+        "date": "20/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityWhatsapp_181226",
@@ -107,16 +107,6 @@
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_151226baz",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "16/12/2026 @ 18:37",
-        "date_scraping1": "15/12/2026 @ 19:40",
-        "date": "15/12/2026",
-        "heure": "19:40",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_141226plp",
         "badge": ""
     }
 ]
