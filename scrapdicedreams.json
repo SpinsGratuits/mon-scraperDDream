@@ -1,6 +1,36 @@
 [
     {
         "source": "gamewave",
+        "date_scraping": "20/12/2026 @ 19:05",
+        "date_scraping1": "20/12/2026 @ 00:00",
+        "date": "20/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_201226wer",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "20/12/2026 @ 19:05",
+        "date_scraping1": "20/12/2026 @ 00:00",
+        "date": "20/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_191226kco",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "20/12/2026 @ 19:05",
+        "date_scraping1": "20/12/2026 @ 00:00",
+        "date": "20/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_191226dns",
+        "badge": "NEW"
+    },
+    {
+        "source": "gamewave",
         "date_scraping": "20/12/2026 @ 06:05",
         "date_scraping1": "20/12/2026 @ 00:00",
         "date": "20/12/2026",
