@@ -1,45 +1,5 @@
 [
     {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "21/12/2026 @ 16:05",
-        "date": "21/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_211226cnk",
-        "badge": "NEW"
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "21/12/2026 @ 16:05",
-        "date": "21/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_211226fre",
-        "badge": "NEW"
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "21/12/2026 @ 20:05",
-        "date_scraping1": "21/12/2026 @ 00:00",
-        "date": "21/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_211226guy",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "21/12/2026 @ 16:05",
-        "date": "21/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/90a7j",
-        "badge": "NEW"
-    },
-    {
         "source": "gamewave",
         "date_scraping": "21/12/2026 @ 20:05",
         "date_scraping1": "21/12/2026 @ 00:00",
@@ -53,21 +13,21 @@
         "source": "gamewave",
         "date_scraping": "21/12/2026 @ 20:05",
         "date_scraping1": "21/12/2026 @ 00:00",
-        "date": "20/12/2026",
+        "date": "21/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_211226guy",
+        "badge": ""
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "21/12/2026 @ 20:05",
+        "date_scraping1": "21/12/2026 @ 00:00",
+        "date": "21/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_201226ghj",
         "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "20/12/2026 @ 16:05",
-        "date": "20/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_201226wer&d10x_link_id=giq1QYkVb2612&af_sub5=d10xlidaf_giq1QYkVb2612&adj_d10x_link_id=giq1QYkVb2612",
-        "badge": "NEW"
     },
     {
         "source": "gamewave",
@@ -77,6 +37,26 @@
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_201226wer",
+        "badge": ""
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "20/12/2026 @ 19:05",
+        "date_scraping1": "20/12/2026 @ 00:00",
+        "date": "20/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_191226kco",
+        "badge": ""
+    },
+    {
+        "source": "gamewave",
+        "date_scraping": "20/12/2026 @ 19:05",
+        "date_scraping1": "20/12/2026 @ 00:00",
+        "date": "20/12/2026",
+        "heure": "00:00",
+        "recompense": "50 Dés gratuits",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_191226dns",
         "badge": ""
     },
     {
@@ -91,26 +71,6 @@
     },
     {
         "source": "gamewave",
-        "date_scraping": "20/12/2026 @ 19:05",
-        "date_scraping1": "20/12/2026 @ 00:00",
-        "date": "19/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_191226dns",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "20/12/2026 @ 19:05",
-        "date_scraping1": "20/12/2026 @ 00:00",
-        "date": "19/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_191226kco",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
         "date_scraping": "19/12/2026 @ 19:05",
         "date_scraping1": "19/12/2026 @ 00:00",
         "date": "19/12/2026",
@@ -118,16 +78,6 @@
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_191226asc",
         "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "19/12/2026 @ 16:05",
-        "date": "19/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/obrdG",
-        "badge": "NEW"
     },
     {
         "source": "gamewave",
@@ -146,18 +96,8 @@
         "date": "18/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_181226hbx",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_181226ndk",
         "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 16:05",
-        "date_scraping1": "18/12/2026 @ 16:05",
-        "date": "18/12/2026",
-        "heure": "16:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://d10xl.com/dicedreams/BDwRq",
-        "badge": "NEW"
     },
     {
         "source": "gamewave",
@@ -166,7 +106,7 @@
         "date": "18/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_181226ndk",
+        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_181226hbx",
         "badge": ""
     },
     {
