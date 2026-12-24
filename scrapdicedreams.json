@@ -40,16 +40,6 @@
         "badge": "NEW"
     },
     {
-        "source": "gamewave",
-        "date_scraping": "23/12/2026 @ 18:52",
-        "date_scraping1": "23/12/2026 @ 00:00",
-        "date": "23/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityWhatsapp_231226",
-        "badge": ""
-    },
-    {
         "source": "mosttechs",
         "date_scraping": "23/12/2026 @ 18:05",
         "date_scraping1": "22/12/2026 @ 18:05",
@@ -113,16 +103,6 @@
         "source": "gamewave",
         "date_scraping": "21/12/2026 @ 20:05",
         "date_scraping1": "21/12/2026 @ 00:00",
-        "date": "21/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityWhatsapp_211226caz",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "21/12/2026 @ 20:05",
-        "date_scraping1": "21/12/2026 @ 00:00",
         "date": "20/12/2026",
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
@@ -147,36 +127,6 @@
         "heure": "00:00",
         "recompense": "50 Dés gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_201226wer",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "24/12/2026 @ 00:05",
-        "date_scraping1": "20/12/2026 @ 19:40",
-        "date": "20/12/2026",
-        "heure": "19:40",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityBroadcast_191226kco",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "24/12/2026 @ 00:05",
-        "date_scraping1": "20/12/2026 @ 19:40",
-        "date": "20/12/2026",
-        "heure": "19:40",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_191226dns",
-        "badge": ""
-    },
-    {
-        "source": "gamewave",
-        "date_scraping": "20/12/2026 @ 06:05",
-        "date_scraping1": "20/12/2026 @ 00:00",
-        "date": "20/12/2026",
-        "heure": "00:00",
-        "recompense": "50 Dés gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_Trading_191226",
         "badge": ""
     }
 ]
