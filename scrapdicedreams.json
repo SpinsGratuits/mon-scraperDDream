@@ -1,13 +1,23 @@
 [
     {
         "source": "mosttechs",
+        "date_scraping": "26/12/2026 @ 15:05",
+        "date_scraping1": "26/12/2026 @ 15:05",
+        "date": "26/12/2026",
+        "heure": "15:05",
+        "recompense": "Rolls gratuits",
+        "lienurl": "https://d10xl.com/dicedreams/31Sjj",
+        "badge": "NEW"
+    },
+    {
+        "source": "mosttechs",
         "date_scraping": "26/12/2026 @ 08:05",
         "date_scraping1": "26/12/2026 @ 08:05",
         "date": "26/12/2026",
         "heure": "08:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_251226cvv",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
