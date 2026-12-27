@@ -7,7 +7,7 @@
         "heure": "20:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_261226bnn",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -17,7 +17,7 @@
         "heure": "18:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_261226bnp&d10x_link_id=giqjUU28v2612&af_sub5=d10xlidaf_giqjUU28v2612&adj_d10x_link_id=giqjUU28v2612",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "source": "mosttechs",
@@ -107,26 +107,6 @@
         "heure": "05:05",
         "recompense": "Rolls gratuits",
         "lienurl": "https://d10xl.com/dicedreams/lHs5u",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "23/12/2026 @ 18:05",
-        "date_scraping1": "22/12/2026 @ 18:05",
-        "date": "22/12/2026",
-        "heure": "18:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_221226cbp",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "22/12/2026 @ 17:54",
-        "date_scraping1": "22/12/2026 @ 17:54",
-        "date": "22/12/2026",
-        "heure": "17:54",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_221226cxq",
         "badge": ""
     }
 ]
