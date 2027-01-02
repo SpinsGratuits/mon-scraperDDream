@@ -58,25 +58,5 @@
         "recompense": "Rolls gratuits",
         "lienurl": "https://d10xl.com/dicedreams/ieaTD",
         "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "28/12/2026 @ 19:05",
-        "date_scraping1": "28/12/2026 @ 19:05",
-        "date": "28/12/2026",
-        "heure": "19:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityPost_281226bnm",
-        "badge": ""
-    },
-    {
-        "source": "mosttechs",
-        "date_scraping": "28/12/2026 @ 17:05",
-        "date_scraping1": "28/12/2026 @ 17:05",
-        "date": "28/12/2026",
-        "heure": "17:05",
-        "recompense": "Rolls gratuits",
-        "lienurl": "https://rewards.dicedreams.com/?handler=reward&link=CommunityStory_281226bnm",
-        "badge": ""
     }
 ]
